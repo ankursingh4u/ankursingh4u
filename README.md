@@ -72,13 +72,13 @@
 <!--START_SECTION:latest-->
 | Project | What it is | Live | Last pushed |
 |---|---|---|---|
-| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-11-29 |
-| **[booknetic](https://github.com/ankursingh4u/booknetic)** | — | — | 2026-11-28 |
-| **[PalmInsights](https://github.com/ankursingh4u/PalmInsights)** | — | [demo](https://palm-drab.vercel.app) | 2026-11-28 |
+| **[booknetic](https://github.com/ankursingh4u/booknetic)** | — | — | 2026-11-30 |
+| **[PalmInsights](https://github.com/ankursingh4u/PalmInsights)** | — | [demo](https://palm-drab.vercel.app) | 2026-11-30 |
+| **[palm-line-detector](https://github.com/ankursingh4u/palm-line-detector)** | Deterministic CV palm-line detection service (FastAPI wrapper around yeonsumia/palmistry) for PalmInsight | — | 2026-11-30 |
+| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-11-30 |
 | **[codershivewebsite](https://github.com/ankursingh4u/codershivewebsite)** | Codershive website | — | 2026-11-28 |
 | **[craftharmony](https://github.com/ankur4work/craftharmony)** | — | [demo](https://craftharmony.vercel.app) | 2026-11-28 |
 | **[craftharmoney](https://github.com/ankursingh4u/craftharmoney)** | — | — | 2026-11-26 |
-| **[palm-line-detector](https://github.com/ankursingh4u/palm-line-detector)** | Deterministic CV palm-line detection service (FastAPI wrapper around yeonsumia/palmistry) for PalmInsight | — | 2026-11-26 |
 | **[CountDown](https://github.com/ankursingh4u/CountDown)** | — | — | 2026-11-24 |
 <!--END_SECTION:latest-->
 
