@@ -72,14 +72,14 @@
 <!--START_SECTION:latest-->
 | Project | What it is | Live | Last pushed |
 |---|---|---|---|
+| **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-03 |
+| **[imagenius](https://github.com/ankur4work/imagenius)** | — | — | 2026-12-03 |
+| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-02 |
 | **[CountDown](https://github.com/ankursingh4u/CountDown)** | — | — | 2026-12-02 |
 | **[booknetic](https://github.com/ankursingh4u/booknetic)** | — | — | 2026-12-01 |
-| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-01 |
 | **[PalmInsights](https://github.com/ankursingh4u/PalmInsights)** | — | [demo](https://palm-drab.vercel.app) | 2026-12-01 |
 | **[palm-line-detector](https://github.com/ankursingh4u/palm-line-detector)** | Deterministic CV palm-line detection service (FastAPI wrapper around yeonsumia/palmistry) for PalmInsight | — | 2026-12-01 |
 | **[codershivewebsite](https://github.com/ankursingh4u/codershivewebsite)** | Codershive website | — | 2026-11-28 |
-| **[craftharmony](https://github.com/ankur4work/craftharmony)** | — | [demo](https://craftharmony.vercel.app) | 2026-11-28 |
-| **[craftharmoney](https://github.com/ankursingh4u/craftharmoney)** | — | — | 2026-11-26 |
 <!--END_SECTION:latest-->
 
 ---
@@ -89,13 +89,13 @@
 <!--START_SECTION:stats-->
 <table align="center">
   <tr>
-    <td align="center" width="175"><h1>📦&nbsp;93</h1><b>Repositories</b><br/><sub>shipped &amp; maintained</sub></td>
+    <td align="center" width="175"><h1>📦&nbsp;94</h1><b>Repositories</b><br/><sub>shipped &amp; maintained</sub></td>
     <td align="center" width="175"><h1>🧑‍💻&nbsp;87</h1><b>Followers</b><br/><sub>&amp; counting</sub></td>
     <td align="center" width="175"><h1>🚀&nbsp;2021</h1><b>Building since</b><br/><sub>5 years in</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-02.</sub></p>
+<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-03.</sub></p>
 <!--END_SECTION:stats-->
 
 <p align="center">
