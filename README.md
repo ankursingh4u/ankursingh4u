@@ -72,8 +72,8 @@
 <!--START_SECTION:latest-->
 | Project | What it is | Live | Last pushed |
 |---|---|---|---|
-| **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-04 |
 | **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-04 |
+| **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-04 |
 | **[imagenius](https://github.com/ankur4work/imagenius)** | — | — | 2026-12-03 |
 | **[CountDown](https://github.com/ankursingh4u/CountDown)** | — | — | 2026-12-02 |
 | **[booknetic](https://github.com/ankursingh4u/booknetic)** | — | — | 2026-12-01 |
@@ -95,7 +95,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-04.</sub></p>
+<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-05.</sub></p>
 <!--END_SECTION:stats-->
 
 <p align="center">
