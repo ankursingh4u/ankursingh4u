@@ -72,14 +72,14 @@
 <!--START_SECTION:latest-->
 | Project | What it is | Live | Last pushed |
 |---|---|---|---|
-| **[taskalignly](https://github.com/ankursingh4u/taskalignly)** | — | — | 2026-12-17 |
+| **[PMS](https://github.com/ankursingh4u/PMS)** | — | — | 2026-12-17 |
 | **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-17 |
+| **[taskalignly](https://github.com/ankursingh4u/taskalignly)** | — | — | 2026-12-17 |
 | **[UpsellBoost](https://github.com/ankursingh4u/UpsellBoost)** | — | — | 2026-12-15 |
 | **[searchgap](https://github.com/ankur4work/searchgap)** | — | — | 2026-12-12 |
 | **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-04 |
 | **[imagenius](https://github.com/ankur4work/imagenius)** | — | — | 2026-12-03 |
 | **[CountDown](https://github.com/ankursingh4u/CountDown)** | — | — | 2026-12-02 |
-| **[booknetic](https://github.com/ankursingh4u/booknetic)** | — | — | 2026-12-01 |
 <!--END_SECTION:latest-->
 
 ---
@@ -89,7 +89,7 @@
 <!--START_SECTION:stats-->
 <table align="center">
   <tr>
-    <td align="center" width="175"><h1>📦&nbsp;96</h1><b>Repositories</b><br/><sub>shipped &amp; maintained</sub></td>
+    <td align="center" width="175"><h1>📦&nbsp;97</h1><b>Repositories</b><br/><sub>shipped &amp; maintained</sub></td>
     <td align="center" width="175"><h1>🧑‍💻&nbsp;87</h1><b>Followers</b><br/><sub>&amp; counting</sub></td>
     <td align="center" width="175"><h1>🚀&nbsp;2021</h1><b>Building since</b><br/><sub>5 years in</sub></td>
   </tr>
