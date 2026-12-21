@@ -95,7 +95,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-20.</sub></p>
+<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-21.</sub></p>
 <!--END_SECTION:stats-->
 
 <p align="center">
