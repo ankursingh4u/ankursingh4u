@@ -72,14 +72,14 @@
 <!--START_SECTION:latest-->
 | Project | What it is | Live | Last pushed |
 |---|---|---|---|
-| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-25 |
+| **[pixelultra](https://github.com/ankursingh4u/pixelultra)** | — | — | 2026-12-26 |
+| **[Pixovanta](https://github.com/ankursingh4u/Pixovanta)** | — | — | 2026-12-26 |
+| **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-26 |
+| **[ankursingh4u](https://github.com/ankursingh4u/ankursingh4u)** | — | — | 2026-12-26 |
 | **[CODERSHIVE](https://github.com/ankursingh4u/CODERSHIVE)** | — | — | 2026-12-24 |
-| **[pixelultra](https://github.com/ankursingh4u/pixelultra)** | — | — | 2026-12-21 |
 | **[PMS](https://github.com/ankursingh4u/PMS)** | — | — | 2026-12-18 |
 | **[taskalignly](https://github.com/ankursingh4u/taskalignly)** | — | — | 2026-12-18 |
 | **[UpsellBoost](https://github.com/ankursingh4u/UpsellBoost)** | — | — | 2026-12-15 |
-| **[searchgap](https://github.com/ankur4work/searchgap)** | — | — | 2026-12-12 |
-| **[url-shortener](https://github.com/ankursingh4u/url-shortener)** | Kutt URL shortener (patched fork) - self-hosted on Coolify | — | 2026-12-04 |
 <!--END_SECTION:latest-->
 
 ---
