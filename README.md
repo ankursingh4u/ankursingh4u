@@ -91,11 +91,11 @@
   <tr>
     <td align="center" width="175"><h1>📦&nbsp;99</h1><b>Repositories</b><br/><sub>shipped &amp; maintained</sub></td>
     <td align="center" width="175"><h1>🧑‍💻&nbsp;87</h1><b>Followers</b><br/><sub>&amp; counting</sub></td>
-    <td align="center" width="175"><h1>🚀&nbsp;2021</h1><b>Building since</b><br/><sub>5 years in</sub></td>
+    <td align="center" width="175"><h1>🚀&nbsp;2021</h1><b>Building since</b><br/><sub>6 years in</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2026-12-31.</sub></p>
+<p align="center"><sub>🔄 Live from the GitHub API across both accounts — last refreshed 2027-01-01.</sub></p>
 <!--END_SECTION:stats-->
 
 <p align="center">
